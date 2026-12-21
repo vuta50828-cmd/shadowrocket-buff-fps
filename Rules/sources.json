@@ -1,0 +1,8 @@
+{
+  "domains": [
+    "https://raw.githubusercontent.com/<USER>/<REPO>/main/Rules/seeds/domains.txt"
+  ],
+  "cidrs": [
+    "https://raw.githubusercontent.com/<USER>/<REPO>/main/Rules/seeds/cidrs.txt"
+  ]
+}
