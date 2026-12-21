@@ -1,0 +1,17 @@
+# Roblox
+DOMAIN-SUFFIX,roblox.com,DIRECT
+DOMAIN-SUFFIX,rbxcdn.com,DIRECT
+DOMAIN-SUFFIX,rbxinfra.net,DIRECT
+DOMAIN-SUFFIX,robloxlabs.com,DIRECT
+
+# Garena / Free Fire / Lien Quan (Arena of Valor)
+DOMAIN-SUFFIX,garena.com,DIRECT
+DOMAIN-SUFFIX,garena.vn,DIRECT
+DOMAIN-SUFFIX,gop.com,DIRECT
+DOMAIN-SUFFIX,freefiremobile.com,DIRECT
+
+# PUBG Mobile
+DOMAIN-SUFFIX,pubgmobile.com,DIRECT
+DOMAIN-SUFFIX,proximabeta.com,DIRECT
+DOMAIN-SUFFIX,igamecj.com,DIRECT
+DOMAIN-SUFFIX,gcloudsdk.com,DIRECT
